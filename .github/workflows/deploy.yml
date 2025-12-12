@@ -1,0 +1,37 @@
+name: Deploy Docusaurus to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    name: Deploy to GitHub Pages
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+        with:
+          fetch-depth: 0 # Retrieve full history for Docusaurus build
+
+      - uses: actions/setup-node@v3
+        with:
+          node-version: 18.x
+
+      - name: Setup Docusaurus dependencies
+        run: npm install
+        working-directory: ./frontend
+
+      - name: Build Docusaurus website
+        run: npm run build
+        working-directory: ./frontend
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./frontend/build
+          # The following lines are important to make Docusaurus work correctly with GitHub Pages
+          # and ensure the correct base URL is used for assets.
+          # This should match the `baseUrl` in docusaurus.config.ts
+          # cname: example.com # Uncomment if you have a custom domain

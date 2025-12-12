@@ -31,7 +31,14 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **AI/Spec-Driven Book Creation**: Does the plan align with the primary goal of creating a book with Docusaurus and GitHub Pages?
+- [ ] **Reusable Intelligence**: Does the plan leverage Gemini Subagents and Agent Skills for modular AI capabilities?
+- [ ] **Authentication and Personalization**: Does the plan incorporate Better-Auth and user data collection for personalization?
+- [ ] **On-Demand Personalization**: Does the plan include the "Personalize Chapter" feature?
+- [ ] **On-Demand Translation**: Does the plan include the "Translate to Urdu" feature?
+- [ ] **Full-Book Translation**: Does the plan account for the full-book translation system?
+- [ ] **Reproducibility and Developer-Friendliness**: Is the plan designed for reproducibility and developer-friendliness?
+- [ ] **Spec-Kit Plus Integration**: Does the plan adhere to the Spec-Kit Plus standards?
 
 ## Project Structure
 

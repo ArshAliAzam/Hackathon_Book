@@ -1,55 +1,57 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: 0.0.0 → 1.0.0
+- List of modified principles:
+  - PRINCIPLE_1_NAME → AI/Spec-Driven Book Creation
+  - PRINCIPLE_2_NAME → Reusable Intelligence
+  - PRINCIPLE_3_NAME → Authentication and Personalization
+  - PRINCIPLE_4_NAME → On-Demand Personalization
+  - PRINCIPLE_5_NAME → On-Demand Translation
+  - PRINCIPLE_6_NAME → Full-Book Translation
+- Added sections:
+  - Reproducibility and Developer-Friendliness
+  - Spec-Kit Plus Integration
+- Removed sections: None
+- Templates requiring updates:
+  - ✅ .specify/templates/plan-template.md
+  - ✅ .specify/templates/spec-template.md
+  - ✅ .specify/templates/tasks-template.md
+- Follow-up TODOs: None
+-->
+# AI/Spec-Driven Book Project Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. AI/Spec-Driven Book Creation
+The project's primary goal is to implement a complete AI/Spec-Driven Book created using Docusaurus and deployed to GitHub Pages. All development must align with this central objective.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Reusable Intelligence
+The system will be built with reusable intelligence using Gemini Subagents and Agent Skills. This modular approach ensures that AI capabilities are scalable, maintainable, and can be leveraged across different parts of the project.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Authentication and Personalization
+User authentication will be implemented using Better-Auth. The signup process must collect data about the user's software/hardware background to enable automatic content personalization.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. On-Demand Personalization
+Logged-in users must have the ability to press a “Personalize Chapter” button at the top of each chapter, which will trigger AI-driven content customization based on their profile.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. On-Demand Translation
+Each chapter must include a “Translate to Urdu” button that provides an immediate translation of the content for logged-in users.
 
-### [PRINCIPLE_6_NAME]
+### VI. Full-Book Translation
+A full-book translator must be available to convert all English content into Roman Urdu upon user request, ensuring accessibility for a wider audience.
 
+### VII. Reproducibility and Developer-Friendliness
+The entire system, including architecture, workflows, and technical guidance, must be designed to be reproducible and developer-friendly. Clear documentation and best practices are mandatory.
 
-[PRINCIPLE__DESCRIPTION]
+### VIII. Spec-Kit Plus Integration
+The book will be written using Spec-Kit Plus, and all content generation and management must be compatible with its standards and workflows.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development Workflow
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+All development must follow a Spec-Driven Development (SDD) approach. This includes creating specifications, plans, and tasks before implementation. All work must be tracked and managed through this process.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution is the single source of truth for project principles and governance. Any proposed changes must be reviewed and approved by the project lead. All pull requests and reviews must verify compliance with this constitution.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-12 | **Last Amended**: 2025-12-12
