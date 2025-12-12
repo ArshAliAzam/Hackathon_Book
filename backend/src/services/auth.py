@@ -7,6 +7,7 @@ from sqlalchemy.orm import Session
 
 from backend.src.config import settings
 from backend.src.models.user import User
+from backend.src.models.profile import Profile # New import
 
 pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
 
@@ -33,3 +34,21 @@ def authenticate_user(db: Session, email: str, password: str) -> Optional[User]:
     if not verify_password(password, user.hashed_password):
         return None
     return user
+
+def create_user_with_profile(
+    db: Session, email: str, password: str, software_background: str, hardware_background: str
+) -> User:
+    hashed_password = get_password_hash(password)
+    new_user = User(email=email, hashed_password=hashed_password)
+    db.add(new_user)
+    db.flush() # Use flush to get the user ID before commit
+
+    new_profile = Profile(
+        user_id=new_user.id,
+        software_background=software_background,
+        hardware_background=hardware_background,
+    )
+    db.add(new_profile)
+    db.commit()
+    db.refresh(new_user)
+    return new_user

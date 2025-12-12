@@ -87,6 +87,16 @@ const config: Config = {
           position: 'left',
           label: 'Docs',
         },
+        {
+          to: '/signup',
+          label: 'Sign Up',
+          position: 'right',
+        },
+        {
+          to: '/signin',
+          label: 'Sign In',
+          position: 'right',
+        },
         // Removed Blog link as it's not part of the core project for now
         {
           href: 'https://github.com/panaversity/hackathon_book', // Link to your project's GitHub repo
