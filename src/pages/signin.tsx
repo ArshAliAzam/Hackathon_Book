@@ -1,13 +1,13 @@
 import React, { useState } from 'react';
 import Layout from '@theme/Layout';
-import axios from 'axios';
+import axios, { AxiosError } from 'axios';
 
 function Signin() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [message, setMessage] = useState('');
 
-  const handleSubmit = async (event: React.FormEvent) => {
+  const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     try {
       const response = await axios.post(
@@ -26,8 +26,8 @@ function Signin() {
       localStorage.setItem('access_token', response.data.access_token);
       setMessage('Signin successful!');
       // Redirect or update UI
-    } catch (error: any) {
-      setMessage(error.response?.data?.detail || 'Signin failed.');
+    } catch (error: AxiosError) {
+      setMessage(error.response?.data?.detail || error.message || 'Signin failed.');
     }
   };
 

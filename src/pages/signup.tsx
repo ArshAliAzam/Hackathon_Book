@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import Layout from '@theme/Layout';
-import axios from 'axios';
+import axios, { AxiosError } from 'axios';
 
 function Signup() {
   const [email, setEmail] = useState('');
@@ -9,7 +9,7 @@ function Signup() {
   const [hardwareBackground, setHardwareBackground] = useState('');
   const [message, setMessage] = useState('');
 
-  const handleSubmit = async (event: React.FormEvent) => {
+  const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     try {
       // Assuming your backend is running on http://localhost:8000
@@ -20,8 +20,8 @@ function Signup() {
         hardware_background: hardwareBackground,
       });
       setMessage(response.data.message || 'Signup successful!');
-    } catch (error: any) {
-      setMessage(error.response?.data?.detail || 'Signup failed.');
+    } catch (error: AxiosError) {
+      setMessage(error.response?.data?.detail || error.message || 'Signup failed.');
     }
   };
 
